@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+
+        .container{
+            border: 2px solid gray;
+            border-radius:20px;
+            margin-top: 50px;
+            /* background-color: rgb(56, 0, 0); */
+            background-color: rgb(58, 119, 162);
+            box-shadow: 16px 16px 32px rgba(0,0,0,0.3);
+        }
+       .btn-modern {
+    width: 110px;
+    height: 100px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    /* background: linear-gradient(135deg, #5e1b06, #f9f9f9); */
+    background: linear-gradient(135deg, #c5c2c2, #f9f9f9);
+    color: #222;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.btn-modern:hover {
+    transform: scale(1.1); /* button grows slightly */
+    /* background: linear-gradient(135deg, #f6ab3b, #281eac); new gradient on hover */
+    background: linear-gradient(135deg, #355e9b, #f0eeee);
+    color: white;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Focus (when clicked) */
+.btn-modern:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(246, 171, 59, 0.3);
+}
+
+/* Optional: active (when pressed) */
+.btn-modern:active {
+    transform: scale(0.95);
+}
+
+        input{
+            width: 450px;
+            height: 50px;
+            margin: 20px;
+            margin-left: 0;
+            text-align: right;
+            font-weight: 400;
+            font-size: 30px;
+        }
+        .col{
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto" style="width: 500px; height: 610px;">
+        <div>
+                <input id="result" type="text" placeholder="Enter" >
+
+        </div>
+        <div class="col">
+    <button type="button" class="btn-modern" onclick="displayNum(7)">7</button>
+    <button type="button" class="btn-modern" onclick="displayNum(8)">8</button>
+    <button type="button" class="btn-modern" onclick="displayNum(9)">9</button>
+    <button type="button" class="btn-modern" onclick="displayNum('*')">x</button>
+    </div>
+    <div class="col">
+    <button type="button" class="btn-modern" onclick="displayNum(4)">4</button>
+    <button type="button"class="btn-modern"  onclick="displayNum(5)">5</button>
+    <button type="button" class="btn-modern" onclick="displayNum(6)">6</button>
+    <button type="button" class="btn-modern" onclick="displayNum('-')">-</button>
+
+    </div>
+    <div class="col">
+    <button type="button" class="btn-modern" onclick="displayNum(1)">1</button>
+    <button type="button" class="btn-modern" onclick="displayNum(2)">2</button>
+    <button type="button" class="btn-modern" onclick="displayNum(3)">3</button>
+    <button type="button" class="btn-modern" onclick="displayNum('+')">+</button>
+    </div>
+    <div class="col">
+    <button type="button" class="btn-modern" onclick="clearText()">AC</button>
+    <button type="button" class="btn-modern" onclick="displayNum(0)">0</button>
+    <button type="button" class="btn-modern" onclick="displayNum('/')">/</button>
+    <button type="button" class="btn-modern" onclick="calculation()">=</button>
+    </div>
+    <div class="col">
+    <button type="button" class="btn-modern" onclick="lastDigit()"><i class="fa-solid fa-arrow-left"></i></button>
+
+    </div>
+</div>
+
+
+</body>
+</html>
